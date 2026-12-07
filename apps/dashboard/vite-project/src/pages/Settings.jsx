@@ -1,0 +1,15 @@
+
+export default function Settings(){
+ 
+     
+     return<>
+      
+      <h1>
+        This is the settings page here
+      </h1>
+     
+     </>
+
+
+
+}
