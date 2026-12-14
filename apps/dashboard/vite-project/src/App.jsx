@@ -1,10 +1,11 @@
-import { Route,Routes } from "react-router"
+import { Route,Routes } from "react-router-dom"
 
 import Overview from "./pages/Overview"
 import Projects from "./pages/Projects"
 import Deployment from "./pages/Deployment"
 import Servers from "./pages/Servers"
 import MainLayout from "./layout/MainLayout"
+import Enviroments from "./pages/Enviroments"
 
 
 
@@ -21,10 +22,10 @@ function App() {
    <Route path="/deployments" element={<Deployment />} />
 
       <Route path="/servers" element={<Servers />} />
+      <Route path="/enviroments" element={<Enviroments/>}/>
          
+
 </Route>
-
-
 
 </Routes>
 
