@@ -4,6 +4,7 @@ import InfrastructureHealth from "../components/InfrastrucutureHealth"
 
 import RecentDeployments from "../components/RecentDeployments"
 
+import ServerOverview from "../components/ServerOverview"
 export default function Overview(){
  
      
@@ -19,6 +20,8 @@ export default function Overview(){
 
 
    <RecentDeployments/>
+   <ServerOverview/>
+
      
      </>
 

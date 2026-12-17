@@ -54,3 +54,37 @@ export const recentDeployments = [
     deployed: "Just now",
   },
 ];
+
+
+export const servers = [
+  {
+    id: 1,
+    name: "Production EC2",
+    ip: "13.201.xx.xx",
+    region: "Mumbai",
+    status: "Online",
+    cpu: 42,
+    memory: 68,
+    disk: 54,
+  },
+  {
+    id: 2,
+    name: "Staging EC2",
+    ip: "13.202.xx.xx",
+    region: "Mumbai",
+    status: "Online",
+    cpu: 25,
+    memory: 45,
+    disk: 32,
+  },
+  {
+    id: 3,
+    name: "Development Server",
+    ip: "Not available",
+    region: "Local",
+    status: "Offline",
+    cpu: null,
+    memory: null,
+    disk: null,
+  },
+];
