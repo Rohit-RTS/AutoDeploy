@@ -17,7 +17,7 @@ export default function DeploymentActivity() {
   );
 
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm w-">
+    <div className="rounded-xl border border-slate-200 bg-white p-5 m-5 shadow-sm w-">
 
       {/* Header */}
       <div className="mb-6 flex items-center justify-between">

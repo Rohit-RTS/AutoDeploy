@@ -11,7 +11,7 @@ import { servers } from "../data/dashboardData";
 
 function ResourceBar({ label, value, icon: Icon }) {
   return (
-    <div className="space-y-2">
+    <div className="space-y-2 ">
 
       <div className="flex items-center justify-between text-xs">
         <span className="flex items-center gap-2 text-slate-500">
@@ -37,7 +37,8 @@ function ResourceBar({ label, value, icon: Icon }) {
 
 export default function ServerOverview() {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white shadow-sm">
+    <div className="rounded-xl border 
+    m-5 border-slate-200 bg-white shadow-sm">
 
       {/* Header */}
       <div className="flex items-center justify-between border-b border-slate-100 p-5">

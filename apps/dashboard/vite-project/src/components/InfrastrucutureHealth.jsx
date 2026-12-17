@@ -12,7 +12,7 @@ export default function InfrastructureHealth() {
   } = infrastructureHealth;
 
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+    <div className="rounded-xl border border-slate-200 bg-white p-5 m-5 shadow-sm">
 
       {/* Header */}
       <div className="flex items-center justify-between">

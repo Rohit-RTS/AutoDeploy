@@ -4,7 +4,7 @@ import { recentDeployments } from "../data/dashboardData";
 
 export default function RecentDeployments() {
   return (
-    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+    <div className="overflow-hidden m-5 rounded-xl border border-slate-200 bg-white shadow-sm">
 
       {/* Header */}
       <div className="flex items-center justify-between border-b border-slate-100 p-5">
