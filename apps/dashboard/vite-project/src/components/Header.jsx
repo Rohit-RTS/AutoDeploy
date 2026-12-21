@@ -18,7 +18,7 @@ const pageName = location.pathname
            
         <div className="">
 
-        <label htmlFor="overview">Overview - </label> 
+        <label htmlFor="overview" className="text-zinc-500">Overview - </label> 
         <label htmlFor="">{ pageName }</label>
 
 
